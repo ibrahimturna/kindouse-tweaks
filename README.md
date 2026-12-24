@@ -21,6 +21,9 @@ Open the settings with `/ktw`, `/kindouse` or `/kindousetweaks`, or with the min
 **Hide UI (Alt+Z)** (off by default)
 - Hides your name, other names, or both when you hide the interface
 
+**Gathering**
+- Keeps Find Herbs or Find Minerals on: it comes back by itself after dying, a loading screen or anything else that turns it off
+
 **Vendors** (off by default)
 - Auto repair
 - Auto sell junk (hold Shift while opening the merchant to skip both once)
